@@ -21,7 +21,7 @@ toolsButton.onclick = async () => {
 }
 
 creditsButton.onclick = async () => {
-    window.location.href = "./credits.html";
+    window.location.assign("https://www.fanganmaker.com/credits.html");
 }
 
 youtubeButton.onclick = async () => {
