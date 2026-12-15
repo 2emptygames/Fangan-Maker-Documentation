@@ -9,19 +9,19 @@ const twitterButton = document.getElementById("twitter");
 const youtubeButton = document.getElementById("youtube");
 
 button.onclick = async () => {
-    window.location.href = "docs.html";
+    window.location.href = "./docs.html";
 }
 
 gamesButton.onclick = async () => {
-    window.location.href = "games.html";
+    window.location.href = "./games.html";
 }
 
 toolsButton.onclick = async () => {
-    window.location.href = "tools.html";
+    window.location.href = "./tools.html";
 }
 
 creditsButton.onclick = async () => {
-    window.location.href = "credits.html";
+    window.location.href = "./credits.html";
 }
 
 youtubeButton.onclick = async () => {
