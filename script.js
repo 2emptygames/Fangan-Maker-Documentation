@@ -1,6 +1,7 @@
 const button = document.getElementById("button");
 const gamesButton = document.getElementById("games");
 const toolsButton = document.getElementById("tools");
+const creditsButton = document.getElementById("credits");
 const itchioButton = document.getElementById("itchio");
 const gamejoltButton = document.getElementById("gamejolt");
 const discordButton = document.getElementById("discord");
@@ -17,6 +18,10 @@ gamesButton.onclick = async () => {
 
 toolsButton.onclick = async () => {
     window.location.href = "tools.html";
+}
+
+creditsButton.onclick = async () => {
+    window.location.href = "credits.html";
 }
 
 youtubeButton.onclick = async () => {
